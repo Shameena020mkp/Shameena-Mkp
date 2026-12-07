@@ -25,7 +25,8 @@ I'm currently pursuing Data Analytics and learning how to turn raw data into mea
 To become a skilled Data Analyst and use data to support better business decisions.
 
 ### 🤝 Let's Connect!
-- LinkedIn: linkedin.com/in/shameena-mkp-576a30439
+- LinkedIn:
+- linkedin.com/in/shameena-mkp-576a30439
 
 Email:shameenaa020@gmail.com
 
